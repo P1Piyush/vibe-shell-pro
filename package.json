@@ -1,0 +1,14 @@
+{
+  "name": "vibe-shell-pro",
+  "version": "1.0.0",
+  "description": "The ultimate Zsh config for vibe coders.",
+  "main": "index.js",
+  "bin": {
+    "vibe-shell": "./index.js"
+  },
+  "author": "P1Piyush",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2"
+  }
+}
